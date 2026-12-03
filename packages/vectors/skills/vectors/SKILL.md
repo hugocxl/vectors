@@ -78,7 +78,7 @@ import { EmptyInboxVector } from '@hugocxl/vectors/react/empty-inbox';
 - JavaScript exports are trusted SVG strings: inline them with `innerHTML`. An SVG loaded
   with `<img>` cannot follow the text color and draws in a neutral grey.
 
-With `@hugocxl/design-system` markup, put the vector in a `figure-wide` or `figure-grid`
+With `@hugocxl/design` markup, put the vector in a `figure-wide` or `figure-grid`
 component: inline the SVG inside `.ds-media`, replace its root `xmlns` attribute with
 `class="ds-vector"` and `data-vector="<name>"`, remove its `color` attribute, and name it in
 the caption. In React, pass `className="ds-vector"`.
