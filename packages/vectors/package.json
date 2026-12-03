@@ -76,17 +76,18 @@
     "react",
     "react-native"
   ],
-  "homepage": "https://hugocxl.github.io/stack/vectors/",
+  "homepage": "https://github.com/hugocxl/vectors#readme",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hugocxl/stack.git",
-    "directory": "vectors/packages/vectors"
+    "url": "https://github.com/hugocxl/vectors.git",
+    "directory": "packages/vectors"
   },
   "publishConfig": {
     "access": "public"
   },
   "scripts": {
     "prepack": "python3 ../../scripts/generate.py --check"
-  }
+  },
+  "bugs": "https://github.com/hugocxl/vectors/issues"
 }
