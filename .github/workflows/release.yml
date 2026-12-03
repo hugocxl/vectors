@@ -37,8 +37,8 @@ jobs:
     runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
-      - run: swift test --filter VectorsTests
-      - run: xcodebuild -scheme Vectors -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/vectors-ios CODE_SIGNING_ALLOWED=NO build
+      - run: xcodebuild -scheme vectors -destination 'platform=macOS' -derivedDataPath /tmp/vectors-macos -only-testing:VectorsTests test
+      - run: xcodebuild -scheme vectors -destination 'generic/platform=iOS Simulator' -derivedDataPath /tmp/vectors-ios CODE_SIGNING_ALLOWED=NO build
   # npm trusted publishing checks this file name (release.yml), so publishing stays in this workflow.
   release:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
