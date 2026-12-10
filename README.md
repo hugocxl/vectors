@@ -4,7 +4,7 @@
 everything in between, for the web, React, React Native and Swift. Every vector takes the
 color of the text around it, in light and dark. Previously part of hugocxl/stack.
 
-[Read the docs](docs/USAGE.md) · [See the figures](figures/) · [npm](https://www.npmjs.com/package/@hugocxl/vectors)
+[Website](https://hugocxl.github.io/vectors/) · [Read the docs](docs/USAGE.md) · [See the figures](figures/) · [npm](https://www.npmjs.com/package/@hugocxl/vectors)
 
 ## Install
 

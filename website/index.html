@@ -1,0 +1,152 @@
+{{head title="Vectors · 2,000 isometric line illustrations" canonical="" description="2,000 isometric line illustrations for heroes, feature sections, empty states and docs, for the web, React, React Native and Swift. Every vector takes the color of the text around it, in light and dark."}}
+</head>
+<body class="ds" data-layout="plain">
+{{masthead}}
+  <main>
+    <div class="ds-bento">
+      <section class="ds-tile" data-kind="hero" data-span="7">
+        <span class="ds-label">@hugocxl/vectors</span>
+        <h1>Vectors. <span class="ds-muted">{{count}} isometric line illustrations.</span></h1>
+        <p>For heroes, feature sections, empty states, docs and everything in between, on the web, in React, React Native and Swift. Every vector takes the color of the text around it, in light and dark.</p>
+        <p class="ds-actions"><a class="ds-button" href="#install">Install</a><a class="ds-more" href="docs.html">Read the docs{{icon arrow-right}}</a></p>
+      </section>
+      <div class="ds-tile" data-span="5">
+        <figure class="ds-media">{{vector modular-design}}</figure>
+        <h2>Modular design</h2>
+        <p>Interlocking studded module bricks build up a structure, with one module lifted above its matching open socket.</p>
+        <p class="ds-footnote">modular-design.svg · ModularDesignVector · Vector.modularDesign</p>
+      </div>
+
+      <section class="ds-section" id="illustrations">
+        <h2>The illustrations</h2>
+        <p>One subject per drawing, in {{categories}} categories. <span class="ds-muted">Each one sits on a transparent 480 × 360 canvas with a title and a description, from onboarding and empty states to commerce, health and travel.</span></p>
+      </section>
+
+      <section class="ds-tile" data-span="12">
+        <span class="ds-label">Feedback and empty states</span>
+        <ul class="ds-points" data-columns="4">
+          {{item empty-inbox}}
+          {{item no-search-results}}
+          {{item offline-mode}}
+          {{item success-confirmation}}
+        </ul>
+      </section>
+      <section class="ds-tile" data-span="6">
+        <span class="ds-label">Account and onboarding</span>
+        <ul class="ds-points" data-columns="2">
+          {{item create-an-account}}
+          {{item invite-teammates}}
+        </ul>
+      </section>
+      <section class="ds-tile" data-span="6" data-tone="ink">
+        <span class="ds-label">Developer and infrastructure</span>
+        <ul class="ds-points" data-columns="2">
+          {{item deployment}}
+          {{item status-page}}
+        </ul>
+      </section>
+      <section class="ds-tile" data-span="4">
+        <span class="ds-label">Commerce and fulfillment</span>
+        <ul class="ds-points">
+          {{item shopping-cart}}
+        </ul>
+      </section>
+      <section class="ds-tile" data-span="4">
+        <span class="ds-label">Workflow and collaboration</span>
+        <ul class="ds-points">
+          {{item automation}}
+        </ul>
+      </section>
+      <section class="ds-tile" data-span="4">
+        <span class="ds-label">Data and intelligence</span>
+        <ul class="ds-points">
+          {{item analytics}}
+        </ul>
+      </section>
+      <section class="ds-tile" data-span="8">
+        <span class="ds-label">Landing and marketing</span>
+        <ul class="ds-points" data-columns="2">
+          {{item how-it-works}}
+          {{item product-launch}}
+        </ul>
+      </section>
+      <section class="ds-tile" data-span="4">
+        <span class="ds-label">Trust, privacy and governance</span>
+        <ul class="ds-points">
+          {{item encryption}}
+        </ul>
+      </section>
+
+      <section class="ds-section" id="install">
+        <h2>Install</h2>
+        <p>One npm package for the web, React and React Native. <span class="ds-muted">React, React Native and react-native-svg are optional peer dependencies, so a plain JavaScript install adds no framework. Swift has its own package in the same repository.</span></p>
+        <p class="ds-actions"><a class="ds-more" href="https://github.com/hugocxl/vectors/tree/main/figures">Browse all {{count}} on GitHub{{icon arrow-up-right}}</a></p>
+      </section>
+
+      <section class="ds-tile" data-span="6" id="javascript">
+        <span class="ds-label">Web</span>
+        <h2>JavaScript</h2>
+        <p>Each illustration as an SVG string, byte for byte the file in figures/. Use it in the browser or on the server.</p>
+        {{code install 1}}
+        {{code javascript 1}}
+      </section>
+      <section class="ds-tile" data-span="6" id="react">
+        <span class="ds-label">Web</span>
+        <h2>React</h2>
+        <p>Typed components that forward their ref to the svg element and accept every SVG prop. They support React 18 and 19.</p>
+        {{code react 1}}
+      </section>
+      <section class="ds-tile" data-span="6" id="react-native">
+        <span class="ds-label">iOS and Android</span>
+        <h2>React Native</h2>
+        <p>Components on react-native-svg with the same size and color props, in Expo and bare apps, without an SVG transformer or Metro configuration.</p>
+        {{code react-native 2}}
+      </section>
+      <section class="ds-tile" data-span="6" id="swift">
+        <span class="ds-label">Apple platforms</span>
+        <h2>Swift</h2>
+        <p>The Vectors library for Swift 6, macOS 12, iOS 15, tvOS 15 and watchOS 8 or later, with one Vector case per illustration.</p>
+        {{code swift 1}}
+        {{code swift 2}}
+      </section>
+
+      <section class="ds-tile" data-span="12" data-tone="meadow" data-layout="split" id="color">
+        <div>
+          <span class="ds-label">Color</span>
+          <h2>Your color, in light and dark.</h2>
+          <p>Each illustration draws with currentColor and three levels of opacity, like the hierarchical rendering of SF Symbols. Recoloring changes one color and keeps that hierarchy.</p>
+          <p class="ds-actions"><a class="ds-more" href="docs.html#recoloring">Recoloring{{icon arrow-right}}</a></p>
+        </div>
+        <ul class="ds-points">
+          <li><h3>Inline SVG</h3><p>Set CSS color on the svg, or remove its color attribute to inherit.</p></li>
+          <li><h3>React and React Native</h3><p>The color prop. The default is currentColor.</p></li>
+          <li><h3>Swift</h3><p>foregroundStyle, tintColor or contentTintColor.</p></li>
+          <li><h3>An img tag</h3><p>The file keeps its neutral grey, which reads on light and dark backgrounds. Inline it to follow your colors.</p></li>
+        </ul>
+      </section>
+
+      <section class="ds-section" id="details">
+        <h2>Details</h2>
+        <p>The same names and the same artwork on every platform. <span class="ds-muted">modular-design.svg is ModularDesignVector in JavaScript and Vector.modularDesign in Swift.</span></p>
+      </section>
+
+      <section class="ds-tile" data-span="12">
+        <ul class="ds-points" data-columns="3">
+          <li>{{icon ruler}}<h3>Crisp at any size</h3><p>Every line uses a non-scaling stroke, so it stays thin. The illustrations read well from about 160 points wide.</p></li>
+          <li>{{icon accessibility}}<h3>Titled and described</h3><p>Every SVG has role="img", a title that names it and a desc that describes the scene.</p></li>
+          <li>{{icon layers}}<h3>Only what you import</h3><p>ESM with one module per illustration and no side effects, so bundlers keep only the illustrations you use.</p></li>
+          <li>{{icon file-image}}<h3>Plain SVG files</h3><p>Every illustration is a standalone file in figures/. No build step is needed.</p></li>
+          <li>{{icon braces}}<h3>A catalog</h3><p>catalog.json lists every illustration with its name, title, description, category and where it fits on a site.</p></li>
+          <li>{{icon bot}}<h3>An agent skill</h3><p>The npm package ships a skill in skills/vectors/ with a search by use case.</p></li>
+        </ul>
+      </section>
+
+      <section class="ds-cta">
+        <h2>Vectors. <span class="ds-muted">MIT licensed, for personal and commercial work.</span></h2>
+        <p class="ds-actions"><a class="ds-button" href="docs.html">Read the docs</a><a class="ds-more" href="https://github.com/hugocxl/vectors">GitHub{{icon arrow-up-right}}</a></p>
+      </section>
+    </div>
+  </main>
+{{footer}}
+</body>
+</html>

@@ -42,6 +42,21 @@ Commit messages are `<Added|Changed|Removed|Improved|Fixed>: <One user-facing se
 or a name the skill mentions, update the skill in the same commit; `tests/skill.test.mjs`
 checks every name and import in it.
 
+## The website
+
+`website/` is the site at https://hugocxl.github.io/vectors/: a home page of `.ds-tile` cards
+with real vectors, and `docs.html`, built from [docs/USAGE.md](docs/USAGE.md). It follows
+`@hugocxl/design` with no CSS of its own; vectors come from `figures/` and
+`packages/vectors/dist/catalog.json`, and the home page's code blocks are pulled from USAGE.md
+(`{{code <section> <n>}}`), so change the docs there. It is not part of the npm package.
+
+```sh
+cd website && npm ci && npm run build:site && npm run check:site   # writes website/_site
+```
+
+`.github/workflows/pages.yml` deploys it through `reusable-pages.yml` in hugocxl/workflows
+when `website/`, `figures/`, USAGE.md or the catalog change on `main`.
+
 ## Releases
 
 Every push to `main` that passes `.github/workflows/release.yml` publishes a new npm version
